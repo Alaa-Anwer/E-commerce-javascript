@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - E-Commerce Store</title>
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - E-Commerce Store</title>
+  
+  <link rel="stylesheet" href="css/login.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  
+
+</head>
+
+<body>
+  <div class="auth-container">
+    <div class="auth-box">
+      <div class="logo">🛒</div>
+
+      
+      <h1>Welcome Back</h1>
+
+      <p class="subtitle">
+        Login to your account and continue shopping
+      </p>
+
+      <form id="login-form" class="auth-form">
+        <div class="form-group">
+          <label for="login-email">Email Address</label>
+
+          <input type="email" id="login-email" name="email" placeholder="Enter your email" required />
+
+          <span class="error-message" id="login-email-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="login-password">Password</label>
+
+          <input type="password" id="login-password" name="password" placeholder="Enter your password" required />
+
+          <span class="error-message" id="login-password-error"></span>
+        </div>
+
+        <button type="submit" class="auth-btn">
+          Login
+        </button>
+
+        <span class="error-message" id="login-error"></span>
+      </form>
+
+      <div class="divider">
+        <span>OR</span>
+      </div>
+
+      <button class="google-btn">
+        Continue with Google
+      </button>
+
+      <p class="auth-link">
+        Don't have an account?
+        <a href="register.html">Create Account</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+  <script src="js/login.js"></script>
+  
+
+</body>
+
+</html>
+
+  </body>
+</html>
