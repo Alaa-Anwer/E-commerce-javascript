@@ -98,13 +98,6 @@ function updateQty(index, change) {
     localStorage.setItem("cart", JSON.stringify(cart));
     updateCartCount();
     render();
-    Swal.fire({
-      icon: "info",
-      title: "Quantity Updated",
-      text: `Quantity changed to ${cart[index].qty}`,
-      timer: 1000,
-      showConfirmButton: false,
-    });
   }
 }
 
@@ -115,11 +108,4 @@ function removeItem(index) {
   localStorage.setItem("cart", JSON.stringify(cart));
   updateCartCount();
   render();
-  Swal.fire({
-    icon: "warning",
-    title: "Item Removed",
-    text: `${itemTitle} has been removed from your cart`,
-    timer: 1500,
-    showConfirmButton: false,
-  });
 }
