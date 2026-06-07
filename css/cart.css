@@ -297,3 +297,32 @@ body {
     opacity: 1;
     pointer-events: auto;
 }
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 900px) {
+
+    .cart-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cart-item-controls {
+        width: 100%;
+        align-items: center;
+    }
+
+    .cart-summary {
+        position: static;
+    }
+
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+}
